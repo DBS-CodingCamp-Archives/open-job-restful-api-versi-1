@@ -1,0 +1,10 @@
+# Ignore dependencies
+node_modules/
+.env
+
+# Ignore build output
+dist/
+build/
+
+.vscode/
+.idea/
